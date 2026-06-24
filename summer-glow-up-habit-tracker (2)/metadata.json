@@ -1,0 +1,6 @@
+{
+  "name": "Summer Glow-Up Habit Tracker",
+  "description": "Naukowa i grywalizacyjna aplikacja mobilna do śledzenia nawyków poprawiających formę, sen i samopoczucie na lato. Zawiera spersonalizowane plany AI, system miękkich serii i strefę odrodzenia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
